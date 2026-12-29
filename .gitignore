@@ -1,0 +1,25 @@
+# Keep local backups, test data and generated builds out of Git.
+*
+!/.gitignore
+!/.gitattributes
+!/.nojekyll
+!/README.md
+!/index.html
+!/app.js
+!/style.css
+!/icon.svg
+!/vocabulary.tsv
+!/review.pdf
+!/data/
+!/data/course.json
+!/audio/
+!/audio/u??.json
+!/audio/test??.json
+!/audio/intro.json
+!/lectures/
+!/lectures/day??.mp3
+!/tools/
+!/tools/pack.py
+!/tools/check.py
+!/assets/
+!/assets/preview.png
